@@ -1,0 +1,1 @@
+# https-showcase-crafted-magic.lovable.app
